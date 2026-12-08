@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bala Note</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">📝 Bala Note</div>
+
+        <nav>
+            <button onclick="newFile()">New</button>
+            <button onclick="openFile()">Open</button>
+            <button onclick="saveFile()">Save</button>
+            <button onclick="toggleTheme()">Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <textarea id="editor"
+            placeholder="Start typing your notes here..."
+            spellcheck="false"></textarea>
+    </main>
+
+    <footer>
+        <span id="status">Ready</span>
+        <span id="counter">Words: 0 | Characters: 0</span>
+    </footer>
+
+    <input type="file" id="fileInput" accept=".txt,text/plain"
+        hidden onchange="loadFile(event)">
+
+    <script src="script.js"></script>
+</body>
+</html>
